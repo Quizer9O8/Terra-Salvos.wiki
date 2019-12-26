@@ -1,1 +1,1 @@
-.
+[Home](https://github.com/Quizer9O8/Terra-Salvos/wiki)
